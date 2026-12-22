@@ -4,7 +4,7 @@ Analysis code of one research project, written in Quarto. In the usual layout th
 
 ## Project
 
-Project description, data and research design:
+The project description below covers aims, data and research design. It may be out of date: the `.qmd` files show what is implemented and `rendered-files/` the current numbers. Where they disagree with it, follow the code and point out the difference.
 
 @project.md
 
